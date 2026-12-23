@@ -1,0 +1,1 @@
+pandas\nyfinance\nrequests\npytz\n
